@@ -6,7 +6,7 @@ Game-ready files live in `apps/client/public/art/`; do not repaint them in a fro
 ## Current cutter
 
 - `python -I tools/art/cut_art_v2.py SRC_DIR OUT_DIR` (numpy, scipy, Pillow/WebP required).
-- Sources (not committed): `../team-buddies-art-staging/redesign-2026-10-16/src/`.
+- Sources (not committed): `../team-buddies-art-staging/redesign-2026-10-16/src/` (relative to repo root).
   `cast_<character>.png` is a 2x8 grey-key sheet; `idle_<character>.png` is a 1x4 grey-key sheet.
   Props use magenta-key sheets `props_stalls.png`, `props_crates_pads.png`, `props_fx.png`;
   `arena.png` is the approved 1920x1080 open-floor market.
@@ -18,9 +18,9 @@ Game-ready files live in `apps/client/public/art/`; do not repaint them in a fro
 - Manifest `anims` values are `[firstFrame, count]`. The client plays idle at 6fps, run at 12fps,
   carry at 10fps, and holds the four single-frame poses. Prop dimensions in the manifest are authoritative;
   preserve their aspect ratios at display size.
-- Approved output: `../team-buddies-art-staging/redesign-2026-10-16/out/` (26 files).
+- Approved output: `../team-buddies-art-staging/redesign-2026-10-16/out/` (26 files, relative to repo root).
   Copy `out_extra_bg_letterbox.webp` from its parent as `bg_letterbox.webp` (27th file).
-- Approved target: `../team-buddies-art-staging/redesign-2026-10-16/mock_v1b.png`.
+- Approved target: `../team-buddies-art-staging/redesign-2026-10-16/mock_v1b.png` (relative to repo root).
 
 Budget: all of `public/art` <= 3 MB. New exact `du -sb apps/client/public/art`: **2497698 bytes** (27 files including letterbox; before: 767667 bytes).
 
